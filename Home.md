@@ -1,134 +1,190 @@
 2nd Draft:
 
-### **Presentation Plan: Monthly Trends (Dec 2025) + 2025/2026 Horizon**
+Presentation Structure
+Total Slides: 16 Date: January 2, 2026 Analyst: Cyber Risk Intelligence (G-SIB Focus)
 
-**Total Slides:** 17
-**Focus:** Banking Sector (G-SIB scope), French Specifics, Global Impact.
+Part 1: Strategic Horizon (2025 Retrospective & 2026 Outlook)
+Slide 1: 2025 Year in Review – The "Extortion Economy"
+Global Threat Volume: Global ransomware incidents surged by 50% year-over-year in 2025.
 
----
+The Strategic Shift:
 
-#### **Section 1: Monthly Operational Update (December 2025)**
+Encryption vs. Extortion: As backups improved, attackers pivoted. "Extortion-only" attacks (data theft without encryption) tripled to 12% of all incidents.
 
-**Slide 1: Title & Executive Summary**
+Payment Rates: Victim payment rates dropped to historic lows (~30-36%), forcing attackers to increase volume to maintain revenue.
 
-* **Title:** Monthly Cyber Threat Trends (December 2025) & 2026 Strategic Outlook.
-* **Date:** January 2, 2026.
-* **Executive Summary:** December was defined by the targeting of French national infrastructure (La Poste) and the escalation of supply chain risks for US financial institutions (Marquis). As we close 2025, the shift from encryption to "extortion-only" ransomware and the weaponization of AI are the defining themes for the year ahead.
+Financial Sector Impact:
 
-**Slide 2: Notable Incidents Observed (December 2025)**
+65% of financial organizations reported being hit by ransomware in 2025 (up from 64% in 2023).
 
-* **La Poste / La Banque Postale (France):** On **Dec 22, 2025**, a massive DDoS attack disrupted online banking and parcel services during the pre-Christmas peak. While no data was lost, service availability was critical.]
-* **Ukraine Power Grid:** On **Dec 29, 2025**, Russian drone and cyber strikes targeted energy substations near Kyiv, marking the 10th anniversary of the 2015 grid hack with renewed kinetic/cyber hybrid warfare.]
-* **Cisco & SonicWall Zero-Days:** Active exploitation of **CVE-2025-40602** (SonicWall) and **CVE-2025-20393** (Cisco) targeting edge devices in financial networks.]
+Root Cause: 44% of financial sector breaches were attributed to "unknown security gaps" or unpatched vulnerabilities.
 
-**Slide 3: Highlighted Incident – The Marquis Supply Chain Breach**
+Slide 2: 2025 Top Tier Incidents (Retrospective)
+The "Mega Leak": In mid-2025, researchers discovered a dataset of 16 billion stolen credentials, fueling a massive wave of credential stuffing attacks against banking portals throughout Q3 and Q4.
 
-* **Incident:** **Marquis Software Solutions**, a fintech provider for 700+ financial institutions.
-* **Impact:** **780,000+ customers** affected across 70+ banks and credit unions (mostly US-based but relevant for global supply chain awareness).
-* **Vector:** Ransomware group (likely Akira) exploited unpatched SonicWall firewalls.
-* **Key Lesson:** A reminder of **Third-Party Risk**; notifications were sent in Dec 2025, triggering regulatory filings.]
+The Record Heist: North Korea’s Lazarus Group stole $1.5 billion from the Bybit exchange (Feb 2025), utilizing the "TraderTraitor" malware campaign. This set a record for a single crypto-heist.
 
-**Slide 4: Financial Incidents**
+Supply Chain Shock: The Marquis Software Solutions breach (impact confirmed Dec 2025) affected over 700 financial institutions, highlighting the critical fragility of fintech vendors.
 
-* **Lazarus Group (Bybit Update):** FBI confirmed in Dec 2025 that the **$1.5 Billion** theft from Bybit (Feb 2025) is being laundered via "TraderTraitor" wallets. This is the largest single crypto-heist to date.[]
+Slide 3: 2026 Strategic Horizon – Regulatory Tsunami
+DORA Enforcement (Jan 17, 2026):
 
+Oversight Launch: As of this month, the EU oversight framework for Critical Third-Party Providers (CTPPs) officially begins.
 
-* **Wero Phishing:** Following the Dec 2025 "Proof of Concept" for Wero e-commerce transactions in Germany, new phishing campaigns ("Wero Refund" scams) were detected targeting early adopters.]
+Penalty Risk: Non-compliance now carries fines of up to 2% of global turnover for banks and €1 million personal liability for senior managers.
 
-**Slide 5: Threat Actor-Related Trends**
+SWIFT CSP v2026:
 
-* **Lazarus Group (DPRK):** Pivot to attacking **Centralized Exchanges (CEX)** and DeFi bridges to fund state objectives. Theft total for 2025 reached **$2.02 Billion**.]
-* **Sandworm (Russia):** Shift to "Psychological Warfare" targeting energy and logistics in Europe (La Poste attribution suspect, though unclaimed) to disrupt winter morale.]
-* **Volt Typhoon (China):** Continued "Living off the Land" (LOTL) presence in critical infrastructure (Energy/Telecoms) detected in Dec 2025.]
+Mandatory Control 2.4: "Back Office Data Flow Security" moves from advisory to mandatory. Banks must secure the bridge between the secure SWIFT zone and back-office ledgers to prevent fraud.
 
-**Slide 6: External Threat Landscape – Key Trends**
+NIS2: Full transposition across all EU member states is expected to drive higher compliance demands on our corporate clients in energy and transport sectors.
 
-* **Zero-Day Chaining:** Attackers are now "chaining" medium-severity vulnerabilities (e.g., SonicWall Privilege Escalation) with older flaws to achieve root access without authentication.]
-* **API Vulnerabilities:** 2025 saw a **58% increase** in attacks targeting Retail and Fintech APIs (e.g., Marquis breach vector).[]
+Slide 4: 2026 Strategic Horizon – The "Agentic" Threat
+Agentic AI Emergence:
 
+Shift: Attackers are moving from "generative" AI (writing phishing emails) to "Agentic" AI—autonomous agents capable of planning and executing multi-stage attacks without human intervention.[]
 
+Banking Adoption Risk: With 70% of banks experimenting with Agentic AI, the risk of "Shadow AI Agents" (unmanaged autonomous bots) executing unauthorized transactions is a top 2026 concern.
 
-**Slide 7: Overview of Geopolitical Events with Cyber Impact**
+Wero Payment System:
 
-* **France:** The Dec 22 La Poste attack followed a breach of the **Ministry of Interior** email servers (Dec 11-17), suggesting a coordinated campaign against French sovereignty.]
-* **Russia-NATO:** Intensification of hybrid threats; "Operation Sindoor" and winter infrastructure strikes in Ukraine signal a volatile Q1 2026.]
+H1 2026 Launch: The full e-commerce rollout of the Wero wallet in France and Germany will create a new, high-volume attack surface for real-time payment fraud.
 
-**Slide 8: Insights on Ransomware**
+Slide 5: 2026 Strategic Horizon – Infrastructure & Cryptography
+Space & GNSS Dependence:
 
-* **Tactical Shift:** "Extortion-Only" attacks (data theft without encryption) **tripled to 12%** in 2025.
-* **Payment Trends:** The median ransom payment dropped to **$155k** (from $175k in 2023) as fewer victims pay, forcing attackers to increase volume.[]
+Risk: Financial transaction timestamping relies heavily on GNSS (Satellite) timing. ENISA’s 2025 Space Threat Landscape warns that jamming or spoofing could halt trading and ATM synchronization.[
 
+Post-Quantum Cryptography (PQC):
 
-* **Top Target:** **Manufacturing (930 victims)** and **Financial Services (65% of orgs hit)** remained the top targets in 2025.[]
+Deadline: By end of 2026, all EU Member States must define PQC migration roadmaps.
 
+Threat: "Harvest Now, Decrypt Later" remains the primary driver. We must begin inventorying cryptographic assets this year to meet the 5-10 year migration timeline.
 
+Part 2: Monthly Trends New (December 2025)
+Slide 6: Notable Incidents Observed (Dec 2025)
+La Poste / La Banque Postale (France) – Dec 22:
 
-**Slide 9: Fraud and Dark Web Insights**
+Event: Massive DDoS attack disrupted online banking, mobile apps, and parcel services days before Christmas.[]
 
-* **Insider Recruitment:** Dark web ads in Dec 2025 offered **$3,000 - $15,000** for "insider access" to Tier-1 banks and telecom providers.[]
+Impact: Online payments required SMS fallback; digital identity services offline. No data exfiltration confirmed, but significant service denial.
 
+Ukraine Power Grid – Dec 26-30:
 
-* **Phishing Kits:** Rise of **"GhostFrame"** and **"Spiderman"** kits in Dec, designed to bypass MFA on European banking portals by using real-time reverse proxies.[]
+Event: Coordinated Russian missile and cyber strikes on electrical substations in Kyiv and Novgorod regions.
 
+Significance: Marks the 10-year anniversary of the 2015 "Sandworm" grid hack, demonstrating persistent capability.
 
+Slide 7: Highlighted Incident – Marquis Software Solutions
+Date: Breach confirmed late 2025; massive filings/notifications in December 2025.
 
-**Slide 10: Threat Landscape – Emerging Threats**
+Target: Marquis Software Solutions (Marketing/Compliance provider for 700+ banks).
 
-* **Agentic AI:** First observations of "autonomous" malware capable of self-healing and pivoting without C2 instructions.
-* **Space/GNSS Threats:** ENISA's 2025 Space Threat Landscape warns of **GNSS jamming** affecting financial transaction timestamping (crucial for HFT and ledger integrity).]
+Impact: Data of 788,000+ customers exposed, including Social Security Numbers and financial account details.
 
-**Slide 11: Digital Currency Outlook**
+Relevance: This is a classic "Island Hopping" supply chain attack. The attackers exploited a SonicWall vulnerability to bypass the perimeter.
 
-* **Regulation:** ECB pushed for stricter oversight on "non-euro stablecoins" in Dec 2025.
-* **Crime:** With $2.02B stolen in 2025, regulators are expected to enforce "allow-listing" for crypto-asset transfers to unhosted wallets in 2026.]
+Attribution: Suspected link to Akira ransomware group.
 
----
+Slide 8: Financial Incidents & Fraud
+Lazarus Group (Bybit Update):
 
-#### **Section 2: SPECIAL REPORT – 2025 Retrospective**
+In December, the FBI released a comprehensive PSA confirming Lazarus Group's responsibility for the $1.5B Bybit theft earlier in the year.
 
-**Slide 12: 2025 Year in Review – "The Industrialization of Extortion"**
+New Tactic: Use of "TraderTraitor" malware to target DeFi employees.
 
-* **Global Cost:** Cybercrime damages projected to hit **$10.5 Trillion**.]
-* **Defining Stat:** **16 Billion** credentials leaked in the mid-year "Mega Leak", fueling the Dec 2025 credential stuffing waves.]
-* **Top French Incident:** **France Travail** breach (July 2025) exposed 340k users; **La Poste** (Dec 2025) disrupted services.[]
+Wero "Refund" Scams:
 
+Following the Wero PoC in Germany (Dec 2025), phishing campaigns have spiked targeting early adopters.
 
+Modus Operandi: Fraudsters pose as Wero support claiming a "duplicate payment" needs to be refunded, abusing the instant settlement feature.
 
-**Slide 13: Top 3 Financial Sector Breaches of 2025**
+Slide 9: Threat Actor-Related Trends
+Akira (Ransomware):
 
-1. **Lazarus vs. Bybit ($1.5B):** The largest crypto-heist in history.
-2. **Marquis Software (Supply Chain):** Impacted 700+ financial institutions via a vendor.
-3. **Third-Party Payment Processors:** 30% of all breaches in 2025 involved a third-party compromise (doubled from 2024).[]
+Most active group in Dec 2025 targeting the financial sector.
 
+Tactic: Weaponizing unpatched VPNs (Cisco/Ivanti) for initial access.
 
+GhostFrame & Spiderman (Phishing Kits):
 
----
+New sophisticated kits detected in December specifically targeting European banks (including French G-SIBs).
 
-#### **Section 3: SPECIAL REPORT – 2026 Strategic Horizon**
+Capabilities: Real-time MFA bypass and "pixel-perfect" replication of banking portals.
 
-**Slide 14: 2026 Strategic Outlook – Regulatory Tsunami**
+NoName057(16) & CARR (Hacktivists):
 
-* **DORA (Jan 2026 Milestone):** Oversight of **Critical ICT Third-Party Providers (CTPPs)** officially begins. Banks must have their "Register of Information" fully operational.]
-* **SWIFT CSP v2026:** **Control 2.4** (Back Office Data Flow Security) becomes **Mandatory**. Non-compliance risks network exclusion.[]
+Claimed responsibility for the La Poste DDoS, citing French geopolitical alignment as justification.
 
+Slide 10: External Threat Landscape – Key Trends
+Zero-Day Chaining:
 
+Cisco & SonicWall: December saw active exploitation of CVE-2025-20393 (Cisco Secure Email) and CVE-2025-40602 (SonicWall SMA).
 
-**Slide 15: The New Battleground – Wero & Payments**
+Trend: Attackers are "chaining" medium-severity flaws to achieve root access on edge devices, bypassing EDR solutions.
 
-* **Wero Launch:** Full e-commerce rollout in France **H1 2026**.]
-* **Risk:** Expect "Friendly Fraud" (first-party misuse) and "Request to Pay" phishing scams to spike in Q1/Q2 2026.]
-* **Defense:** Banks must update fraud models to detect Wero-specific anomalies (instant, irreversible transfers).
+Credential Stuffing:
 
-**Slide 16: Technology Forecast – AI & Quantum**
+Continued fallout from the mid-year "16 Billion" leak. Automated login attempts against banking APIs rose by 20% in December.[]
 
-* **Agentic AI:** By end of 2026, **70% of banks** will deploy AI agents for defense ("Agentic SOC") to counter autonomous attacks.]
-* **Post-Quantum Cryptography (PQC):** EU Member States must establish PQC migration roadmaps by **end of 2026**. Banks must start inventorying crypto-assets now.[]
+Slide 11: Overview of Geopolitical Events with Cyber Impact
+France (Interior Ministry Breach):
 
+Event: On Dec 11-12, hackers breached email servers of the French Interior Ministry, accessing "sensitive files."[
 
+Connection: This occurred one week prior to the La Poste attack, suggesting a coordinated campaign against French state and quasi-state infrastructure.
 
-**Slide 17: Strategic Recommendations for the Board**
+Russia/Ukraine:
 
-1. **Supply Chain:** Audit all "Marquis-like" fintech vendors immediately for SonicWall/Cisco vulnerabilities.
-2. **Wero Readiness:** Launch customer awareness campaign on "Wero Refund Scams" before the H1 e-commerce launch.
-3. **Insider Threat:** Deploy behavioral analytics (UEBA) to detect "recruited insiders" attempting data exfiltration.
-4. **Resilience:** Conduct a "GNSS-Loss" tabletop exercise to test dependencies on satellite timing for transactions.
+Winter offensive combines kinetic strikes on energy infrastructure with wiper malware attacks (re-emergence of "Sandworm" tactics).
+
+Slide 12: Insights on Ransomware
+Sector Focus:
+
+Manufacturing remains the #1 target globally, but Financial Services is a close second (65% hit rate).
+
+Payment Dynamics:
+
+Refusal to Pay: 64% of victims now refuse to pay ransoms (up from 50% in 2023).
+
+Attacker Pivot: This is driving the shift to data extortion (leaking data) rather than encryption, as seen in the Marquis incident.
+
+Slide 13: Fraud and Dark Web Insights
+Insider Recruitment:
+
+Dark web forums in December showed a spike in ads recruiting "bank insiders."
+
+Offer: $3,000 - $15,000 for valid VPN credentials or RDP access.
+
+Target: Telecom and Banking employees with privileged access.
+
+Deepfake Fraud:
+
+Stat: Fraud attempts using deepfakes grew by 21% YoY.
+
+Trend: "CEO Fraud 2.0" (audio deepfakes) is now being sold as-a-service on underground forums.
+
+Slide 14: Threat Landscape – Emerging Threats
+"Shadow" Agentic AI:
+
+Employees using unapproved AI agents for coding/productivity is creating a new shadow IT vector. Data leaks via these agents were detected in late Dec.
+
+Satellite Jamming:
+
+Increased reports of GNSS interference in Eastern Europe are bleeding into commercial aviation and financial timing systems in the EU.[
+
+Slide 15: Digital Currency Outlook
+ECB Digital Euro:
+
+Update: Dec 2025 speeches emphasized the Digital Euro as a sovereignty requirement to counter non-EU payment rails (Visa/Mastercard).[]
+
+Crypto Regulation:
+
+Bybit Fallout: The $1.5B theft is pushing regulators to enforce stricter KYC on "DeFi Bridges" and mixers, which Lazarus uses to launder funds.
+
+Slide 16: Summary of Actionable Intelligence
+Immediate: Patch Cisco Secure Email and SonicWall SMA immediately (Zero-Day active).
+
+Short Term: Initiate threat hunting for Akira TTPs (VPN exploitation) and review Marquis Software exposure.
+
+Strategic: Prepare Wero fraud detection models for H1 2026 launch and mobilize the DORA CTPP compliance team for the Jan 2026 deadline.
